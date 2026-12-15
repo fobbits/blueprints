@@ -1,0 +1,65 @@
+{
+  "version": {
+    "version": "1.1.2",
+    "wardogs_version": "0.3.3"
+  },
+  "app": "FOBBITS FOB Blueprint Planner",
+  "name": "z",
+  "author": "Kip",
+  "website": "https://fobbits.github.io",
+  "exportedAt": "2026-12-15T17:11:50.976Z",
+  "gridSize": 20,
+  "floors": [
+    [
+      {
+        "instanceId": 1,
+        "itemId": "fob",
+        "r": 9,
+        "c": 9,
+        "w": 3,
+        "d": 3,
+        "dir": 0,
+        "stackIndex": 0,
+        "yOffset": 0,
+        "isUpperSpan": false,
+        "baseFloor": 0,
+        "spanLevel": 1,
+        "totalLevels": 3
+      }
+    ],
+    [
+      {
+        "instanceId": 1,
+        "itemId": "fob",
+        "r": 9,
+        "c": 9,
+        "w": 3,
+        "d": 3,
+        "dir": 0,
+        "stackIndex": 0,
+        "yOffset": 0,
+        "isUpperSpan": true,
+        "baseFloor": 0,
+        "spanLevel": 2,
+        "totalLevels": 3
+      }
+    ],
+    [
+      {
+        "instanceId": 1,
+        "itemId": "fob",
+        "r": 9,
+        "c": 9,
+        "w": 3,
+        "d": 3,
+        "dir": 0,
+        "stackIndex": 0,
+        "yOffset": 0,
+        "isUpperSpan": true,
+        "baseFloor": 0,
+        "spanLevel": 3,
+        "totalLevels": 3
+      }
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "1.0.1",
+  "app": "FOBBITS FOB Blueprint Planner",
+  "name": "a",
+  "author": "Kip",
+  "website": "https://fobbits.github.io",
+  "exportedAt": "2026-12-15T15:08:31.805Z",
+  "gridSize": 20,
+  "floors": [
+    [
+      {
+        "instanceId": 1,
+        "itemId": "hesco_sm",
+        "r": 7,
+        "c": 11,
+        "w": 1,
+        "d": 1,
+        "dir": 0,
+        "stackIndex": 0,
+        "yOffset": 0,
+        "isUpperSpan": false,
+        "baseFloor": 0,
+        "spanLevel": 1,
+        "totalLevels": 1
+      }
+    ],
+    []
+  ]
+}
